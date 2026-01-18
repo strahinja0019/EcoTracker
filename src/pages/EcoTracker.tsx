@@ -65,7 +65,6 @@ const EcoTracker: React.FC = () => {
           </IonContent>
         </IonModal>
 
-
         <IonList>
           {namesArray.map((item, index) => (
             <IonItem key={index}>
